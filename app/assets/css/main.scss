@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-primary font-sans;
+  }
+
+  ::selection {
+    @apply bg-primary text-white;
+  }
+}
