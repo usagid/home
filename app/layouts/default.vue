@@ -28,9 +28,13 @@ const copyEmail = async () => {
           <NuxtLink to="/" class="nav-link">
             <span class="nav-text">home</span>
           </NuxtLink>
-          
+
           <NuxtLink to="/projects" class="nav-link">
             <span class="nav-text">projects</span>
+          </NuxtLink>
+
+          <NuxtLink to="/about" class="nav-link">
+            <span class="nav-text">about</span>
           </NuxtLink>
           
           <NuxtLink to="/pricing" class="nav-link">

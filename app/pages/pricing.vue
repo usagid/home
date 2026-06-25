@@ -3,6 +3,6 @@
     <h1 class="text-6xl font-bold text-primary leading-tight">
       Pricing
     </h1>
-    <p class="text-xl text-primary mt-4">Coming soon.</p>
+    <p class="text-xl text-primary mt-4">Free. Forever.</p>
   </div>
 </template>
